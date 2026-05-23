@@ -13,7 +13,7 @@
       "name": "plainly",
       "source": {
         "source": "git-subdir",
-        "url": "Mapika/plainly",
+        "url": "https://github.com/Mapika/plainly.git",
         "path": "plainly"
       },
       "description": "Catch and fix LLM 'style smells' in non-fiction prose — quality signals, not an AI-detection verdict.",
@@ -27,7 +27,7 @@
       "name": "paper-reader",
       "source": {
         "source": "git-subdir",
-        "url": "Mapika/paper-reader",
+        "url": "https://github.com/Mapika/paper-reader.git",
         "path": "plugins/paper-reader"
       },
       "description": "Read research papers with strict per-claim citations. Fetches PDF + tex source + real BibTeX from open sources (OpenAlex, Crossref, DBLP, ACL, Semantic Scholar, arXiv). Never fabricates citations.",
@@ -40,7 +40,7 @@
       "name": "nice-figures",
       "source": {
         "source": "git-subdir",
-        "url": "Mapika/nice-figures",
+        "url": "https://github.com/Mapika/nice-figures.git",
         "path": "plugins/nice-figures"
       },
       "description": "Generate matplotlib figures in a soft-pastel, warm-earth, research-blog visual register — bold display titles, smoothed trends with shaded bands, rounded bars, minimal axes. Conference-ready white background by default.",

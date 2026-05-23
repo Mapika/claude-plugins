@@ -24,6 +24,4 @@ Then install whichever you want:
 
 Each plugin lives in its own repo; this catalog just points at them, so updates land automatically when you run `/plugin marketplace update mapika`.
 
-## License
-
-MIT © Mark Marosi. Each plugin carries its own license in its repository.
+MIT
