@@ -1,0 +1,54 @@
+{
+  "name": "mapika",
+  "owner": {
+    "name": "Mark Marosi",
+    "email": "marosimark251@gmail.com"
+  },
+  "metadata": {
+    "description": "Mark Marosi's Claude Code plugins — prose linting, research-paper reading, and research-style figures.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "plainly",
+      "source": {
+        "source": "git-subdir",
+        "url": "Mapika/plainly",
+        "path": "plainly"
+      },
+      "description": "Catch and fix LLM 'style smells' in non-fiction prose — quality signals, not an AI-detection verdict.",
+      "homepage": "https://github.com/Mapika/plainly",
+      "repository": "https://github.com/Mapika/plainly",
+      "license": "MIT",
+      "category": "writing",
+      "keywords": ["writing", "prose", "linter", "editing", "style"]
+    },
+    {
+      "name": "paper-reader",
+      "source": {
+        "source": "git-subdir",
+        "url": "Mapika/paper-reader",
+        "path": "plugins/paper-reader"
+      },
+      "description": "Read research papers with strict per-claim citations. Fetches PDF + tex source + real BibTeX from open sources (OpenAlex, Crossref, DBLP, ACL, Semantic Scholar, arXiv). Never fabricates citations.",
+      "homepage": "https://github.com/Mapika/paper-reader",
+      "repository": "https://github.com/Mapika/paper-reader",
+      "category": "research",
+      "keywords": ["research", "papers", "citations", "bibtex", "arxiv"]
+    },
+    {
+      "name": "nice-figures",
+      "source": {
+        "source": "git-subdir",
+        "url": "Mapika/nice-figures",
+        "path": "plugins/nice-figures"
+      },
+      "description": "Generate matplotlib figures in a soft-pastel, warm-earth, research-blog visual register — bold display titles, smoothed trends with shaded bands, rounded bars, minimal axes. Conference-ready white background by default.",
+      "homepage": "https://github.com/Mapika/nice-figures",
+      "repository": "https://github.com/Mapika/nice-figures",
+      "license": "MIT",
+      "category": "data-visualization",
+      "keywords": ["matplotlib", "figures", "charts", "data-visualization", "research"]
+    }
+  ]
+}
