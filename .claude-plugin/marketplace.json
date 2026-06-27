@@ -5,8 +5,8 @@
     "email": "marosimark251@gmail.com"
   },
   "metadata": {
-    "description": "Mark Marosi's Claude Code plugins — prose linting, research-paper reading, and research-style figures.",
-    "version": "1.0.0"
+    "description": "Mark Marosi's Claude Code plugins \u2014 prose linting, research-paper reading, research-style figures, and good-code review.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -16,12 +16,18 @@
         "url": "https://github.com/Mapika/plainly.git",
         "path": "plainly"
       },
-      "description": "Catch and fix LLM 'style smells' in non-fiction prose — quality signals, not an AI-detection verdict.",
+      "description": "Catch and fix LLM 'style smells' in non-fiction prose \u2014 quality signals, not an AI-detection verdict.",
       "homepage": "https://github.com/Mapika/plainly",
       "repository": "https://github.com/Mapika/plainly",
       "license": "MIT",
       "category": "writing",
-      "keywords": ["writing", "prose", "linter", "editing", "style"]
+      "keywords": [
+        "writing",
+        "prose",
+        "linter",
+        "editing",
+        "style"
+      ]
     },
     {
       "name": "paper-reader",
@@ -34,7 +40,13 @@
       "homepage": "https://github.com/Mapika/paper-reader",
       "repository": "https://github.com/Mapika/paper-reader",
       "category": "research",
-      "keywords": ["research", "papers", "citations", "bibtex", "arxiv"]
+      "keywords": [
+        "research",
+        "papers",
+        "citations",
+        "bibtex",
+        "arxiv"
+      ]
     },
     {
       "name": "nice-figures",
@@ -43,12 +55,41 @@
         "url": "https://github.com/Mapika/nice-figures.git",
         "path": "plugins/nice-figures"
       },
-      "description": "Generate matplotlib figures in a soft-pastel, warm-earth, research-blog visual register — bold display titles, smoothed trends with shaded bands, rounded bars, minimal axes. Conference-ready white background by default.",
+      "description": "Generate matplotlib figures in a soft-pastel, warm-earth, research-blog visual register \u2014 bold display titles, smoothed trends with shaded bands, rounded bars, minimal axes. Conference-ready white background by default.",
       "homepage": "https://github.com/Mapika/nice-figures",
       "repository": "https://github.com/Mapika/nice-figures",
       "license": "MIT",
       "category": "data-visualization",
-      "keywords": ["matplotlib", "figures", "charts", "data-visualization", "research"]
+      "keywords": [
+        "matplotlib",
+        "figures",
+        "charts",
+        "data-visualization",
+        "research"
+      ]
+    },
+    {
+      "name": "good-code",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Mapika/good-code.git",
+        "path": "plugins/good-code"
+      },
+      "description": "Teach appropriately-expressive backend code (Python/TS/Go): when to comment, abstract, validate, and handle errors. Every rule has a when-NOT guard, so it curbs LLM over-commenting/over-abstraction without overcorrecting into cryptic code. Bundles real before/after examples and a tripwire scanner.",
+      "homepage": "https://github.com/Mapika/good-code",
+      "repository": "https://github.com/Mapika/good-code",
+      "license": "MIT",
+      "category": "code-quality",
+      "keywords": [
+        "code-quality",
+        "code-style",
+        "refactoring",
+        "backend",
+        "python",
+        "typescript",
+        "go",
+        "maintainability"
+      ]
     }
   ]
 }
